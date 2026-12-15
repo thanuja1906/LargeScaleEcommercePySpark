@@ -1,4 +1,4 @@
-# Large-Scale E-Commerce Data Analysis Using PySpark
+# Large-Scale E-Commerce Data Analysis Using PySpark (HCL Capstone - 3)
 
 ## Overview
 A Big Data analytics project developed using Apache PySpark to process and analyze large-scale e-commerce transaction data. This project uses the Brazilian E-Commerce Public Dataset by Olist to discover sales trends, customer purchasing patterns, and product performance.
